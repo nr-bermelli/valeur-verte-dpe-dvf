@@ -1,0 +1,1 @@
+# Valeur verte : décote des passoires thermiques et risque pour les crédits immobiliers (Val-d'Oise, DVF × DPE)
