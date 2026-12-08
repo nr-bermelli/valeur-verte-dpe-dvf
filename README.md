@@ -4,7 +4,7 @@
 
 Combien perd un logement classé F ou G au diagnostic de performance énergétique (DPE) par rapport à un logement équivalent classé D ? Et que risque une banque qui a financé ces logements si la décote se creuse avec les interdictions de location prévues par la loi Climat et résilience (G depuis 2025, F en 2028, E en 2034) ?
 
-Projet personnel de Nour Bermelli (M2 Data, Économie et Transition, CY Cergy Paris Université). Il fait suite au projet [scoring crédit, Bâle IRB, IFRS 9 et stress test climatique](https://github.com/nr-bermelli/scoring-credit-bale-ifrs9-climat), dont il reprend les notions de LTV, LGD et perte attendue.
+Il fait suite au projet [scoring crédit, Bâle IRB, IFRS 9 et stress test climatique](https://github.com/nr-bermelli/scoring-credit-bale-ifrs9-climat), dont il reprend les notions de LTV, LGD et perte attendue.
 
 ---
 
